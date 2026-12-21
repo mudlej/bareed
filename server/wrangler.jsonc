@@ -1,0 +1,39 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bareed",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-20",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bareed",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "RATE_LIMITER",
+      "namespace_id": "1001",
+      "simple": {
+        "limit": 10,
+        "period": 60
+      }
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "0 0 * * *"
+    ]
+  },
+  "vars": {
+    "ALLOWED_PACKAGES": "com.example.app,com.mudlej.bareed.sample",
+    "MAX_BODY_BYTES": "65536",
+    "REPORTS_PER_CRASH": "50",
+    "REPORTS_PER_PACKAGE": "5000",
+    "CRASHES_PER_PACKAGE": "2000",
+    "DAILY_REPORTS_PER_PACKAGE": "2000",
+    "KEEP_DAYS": "365",
+    "SEEN_KEEP_DAYS": "35",
+    "RATE_LIMIT_PERIOD_SECONDS": "60"
+  }
+}

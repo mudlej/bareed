@@ -1,0 +1,31 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace = 'com.mudlej.bareed.sample'
+    compileSdkVersion 36
+
+    defaultConfig {
+        applicationId 'com.mudlej.bareed.sample'
+        minSdkVersion 23
+        targetSdkVersion 36
+        versionCode 1
+        versionName '1.0'
+        def endpoint = project.findProperty('bareedEndpoint') ?: 'http://127.0.0.1:8787/report'
+        buildConfigField 'String', 'BAREED_ENDPOINT', "\"${endpoint}\""
+    }
+
+    buildFeatures {
+        buildConfig = true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation project(':bareed')
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'com.google.android.material:material:1.14.0'
+}

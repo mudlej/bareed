@@ -1,0 +1,9 @@
+server/node_modules/
+server/.wrangler/
+server/deploy/.wrangler/
+server/deploy/*.jsonc
+!server/deploy/example.jsonc
+server/.dev.vars
+server/coverage/
+server/dist/
+worker-configuration.d.ts

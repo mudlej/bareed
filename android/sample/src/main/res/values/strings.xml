@@ -1,0 +1,13 @@
+<resources>
+    <string name="sample_app_name">Bareed Sample</string>
+    <string name="sample_crash_main">Crash on main thread</string>
+    <string name="sample_crash_background">Crash on a background thread</string>
+    <string name="sample_crash_cause">Crash with a cause chain</string>
+    <string name="sample_crash_oom">Out of memory</string>
+    <string name="sample_crash_twice">Crash twice at once</string>
+    <string name="sample_open_second">Open second screen</string>
+    <string name="sample_toggle_startup">Toggle crash at startup</string>
+    <string name="sample_crash_here">Crash here</string>
+    <string name="sample_startup_on">Crash at startup: on</string>
+    <string name="sample_startup_off">Crash at startup: off</string>
+</resources>

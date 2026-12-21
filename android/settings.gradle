@@ -1,0 +1,4 @@
+rootProject.name = 'bareed-android'
+include ':bareed'
+project(':bareed').projectDir = new File(settingsDir, 'bareed')
+include ':sample'

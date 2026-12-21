@@ -1,0 +1,16 @@
+<resources>
+    <string name="bareed_title">%1$s crashed</string>
+    <string name="bareed_message">Send an anonymous crash report to help fix it?</string>
+    <string name="bareed_details">Details</string>
+    <string name="bareed_detail_error">What went wrong: the error and where in the app it happened</string>
+    <string name="bareed_detail_logs">The app\'s recent log lines</string>
+    <string name="bareed_detail_app_version">App version</string>
+    <string name="bareed_detail_device">Android version and phone model</string>
+    <string name="bareed_detail_storage">Free storage space</string>
+    <string name="bareed_detail_time">Time of the crash</string>
+    <string name="bareed_view_report">View full report</string>
+    <string name="bareed_no">No</string>
+    <string name="bareed_send">Send</string>
+    <string name="bareed_copy">Copy</string>
+    <string name="bareed_close">Close</string>
+</resources>
